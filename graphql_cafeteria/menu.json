@@ -1,0 +1,7 @@
+[
+  {"id": 1, "day": "Monday", "type": "Vegetarian", "name": "Salad Bowl", "price": 5.0},
+  {"id": 2, "day": "Monday", "type": "Non-Vegetarian", "name": "Chicken Sandwich", "price": 6.5},
+  {"id": 3, "day": "Tuesday", "type": "Vegetarian", "name": "Veggie Pizza", "price": 7.0},
+  {"id": 4, "day": "Tuesday", "type": "Non-Vegetarian", "name": "Beef Burger", "price": 8.0},
+  {"id": 5, "day": "Wednesday", "type": "Special", "name": "Chef Special Pasta", "price": 9.0}
+]

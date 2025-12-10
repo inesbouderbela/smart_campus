@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction à l'informatique",
+    "author": "Alice Ben",
+    "available": 5
+  },
+  {
+    "id": 2,
+    "title": "Programmation Python avancée",
+    "author": "Oussema Abdaoui",
+    "available": 0
+  },
+  {
+    "id": 3,
+    "title": "Bases de données SQL",
+    "author": "Ines Bouderbela",
+    "available": 3
+  }
+,
+  {
+    "id": 4,
+    "title": "Développement web avec JavaScript",
+    "author": "Mohamed Trabelsi",
+    "available": 2
+  }
+,
+  {
+    "id": 5,
+    "title": "Algorithmique et structures de données",
+    "author": "Sara Ben Youssef",
+    "available": 4
+  } ]

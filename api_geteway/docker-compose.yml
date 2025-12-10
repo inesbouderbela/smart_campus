@@ -1,0 +1,49 @@
+version: '3.9'
+
+services:
+  rest_library:
+    build: ../rest_library
+    ports:
+      - "5001:5001"
+    networks:
+      - smartcampus_net
+  rest_users:
+    build: ../rest_users
+    ports:
+      - "5005:5005"
+    networks:
+      - smartcampus_net
+
+  soap_exams:
+    build: ../soap_exams
+    ports:
+      - "5002:5002"
+
+  graphql_cafeteria:
+    build: ../graphql_cafeteria
+    ports:
+      - "5003:5003"
+
+  grpc_alerts:
+    build: ../grpc_alerts
+    ports:
+      - "5004:5004"
+
+  api_gateway:
+    build: .
+    ports:
+      - "8000:8000"
+    depends_on:
+      - rest_library
+      - soap_exams
+      - graphql_cafeteria
+      - grpc_alerts
+      - rest_users
+    volumes:
+      - ../grpc_alerts/alerts_pb2.py:/app/alerts_pb2.py
+      - ../grpc_alerts/alerts_pb2_grpc.py:/app/alerts_pb2_grpc.py
+    networks:
+      - smartcampus_net # Assurez-vous que le gateway est sur le réseau
+networks:
+  smartcampus_net:
+    driver: bridge

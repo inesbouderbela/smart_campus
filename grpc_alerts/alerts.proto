@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package grpc_alerts;
+
+message Alert {
+    string message = 1;
+    string type = 2;
+    string timestamp = 3;
+}
+
+message AlertResponse {
+    bool success = 1;
+    string message = 2;
+}
+
+message Empty {}
+
+message AlertList {
+    repeated Alert alerts = 1;
+}
+
+service AlertsService {
+    rpc SendAlert(Alert) returns (AlertResponse);
+    rpc GetRecentAlerts(Empty) returns (AlertList);
+    rpc ClearAlerts(Empty) returns (AlertResponse);
+    rpc GetAlertsByType(AlertTypeRequest) returns (AlertList);
+    rpc GetLastNAlerts(NRequest) returns (AlertList);
+
+
+
+}

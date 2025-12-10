@@ -1,0 +1,20 @@
+<exams>
+    <exam>
+        <filiere>Informatique</filiere>
+        <date>2025-12-20</date>
+        <matiere>Programmation</matiere>
+        <salle>101</salle>
+    </exam>
+    <exam>
+        <filiere>Maths</filiere>
+        <date>2025-12-21</date>
+        <matiere>Analyse</matiere>
+        <salle>102</salle>
+    </exam>
+    <exam>
+        <filiere>Informatique</filiere>
+        <date>2025-12-22</date>
+        <matiere>Base de données</matiere>
+        <salle>103</salle>
+    </exam>
+</exams>
